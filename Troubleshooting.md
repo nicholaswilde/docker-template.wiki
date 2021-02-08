@@ -48,7 +48,7 @@ Most issues with the `Makefile` are because the command lines underneath the tar
 
 ## Publishing
 
-If you receive an unauthorized error when trying to publish the image using the `ci` github action, it's most likely because you either have invalid credentials, or with respect to quay.io, the repository hasn't been created or the robot account hasn't been given write access. See [Publishing#Quay.io](./Publishing#quay.io)
+If you receive an unauthorized error when trying to publish the image using the `ci` github action, it's most likely because you either have invalid credentials, or with respect to quay.io, the repository hasn't been created or the robot account hasn't been given write access. See [Publishing#Quay.io](./Publishing#quayio)
 
 ```bash
 Unauthorized 401
