@@ -24,7 +24,9 @@ Hadolint recommends that the package version be pinned ([DL3018](https://github.
 There are multiple ways to get the package version.
 1. Use the [online database](https://pkgs.alpinelinux.org/packages) to lookup the package version.
 2. Use the error output to get the latest version of the package.
-3. Launch a shell of the Alpine base image.
+```bash
+```
+3. Launch a shell of the Alpine base image and get the policy of the package you're trying to install.
 ```bash
 $ docker run --rm -it alpine:3.13.1 /bin/ash
 $ apk policy <package name>
@@ -37,7 +39,8 @@ $ docker run --rm -it alpine:3.13.1 /bin/ash -c "apk update && apk policy <packa
   1.21.1-r1:
 ...
 ```
-Make sure `alpine:3.13.1` is replaced with the base image version that you're using.
+
+Make sure `alpine:3.13.1` is replaced with the base image version that you're using and that `<package name>` is replaced with the name of the package you're trying to install.
 
 ## Makefile
 
@@ -45,7 +48,7 @@ Most issues with the `Makefile` are because the command lines underneath the tar
 
 ## Publishing
 
-If you receive an unauthorized error when trying to publish the image using the `ci` github action, it's most likely because you either have invalid credentials, or with respect to quay.io, the repository hasn't been created or the robot account hasn't been given write access.
+If you receive an unauthorized error when trying to publish the image using the `ci` github action, it's most likely because you either have invalid credentials, or with respect to quay.io, the repository hasn't been created or the robot account hasn't been given write access. See [Publishing#Quay.io](./Publishing#quay.io)
 
 ```bash
 Unauthorized 401
