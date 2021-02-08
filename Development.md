@@ -1,6 +1,5 @@
 
 ## Setup
-## Build
 
 My docker images are typically linux multi-architecture (armv7, arm64, & amd64) because I run a RPi cluster. I use [buildx](https://docs.docker.com/engine/reference/commandline/buildx/) to build my multi-architecture images.
 
@@ -22,6 +21,7 @@ $ make build
 ```
 
 ## Development
+
 1. Create a new repository using this repository as a [template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template). Make sure the repo name is in the form `docker-<app name>` so that the [ci github action](https://github.com/nicholaswilde/docker-template/blob/main/.github/workflows/ci.yaml) can property extract the docker image name.
 2. Update the `make.env` with the appropriate variables.
 3. Rename the `Dockerfile.alpine` or `Docker.ubuntu` files to `Dockerfile` depending on which base image you'd like to use. Delete the one that is not used.
