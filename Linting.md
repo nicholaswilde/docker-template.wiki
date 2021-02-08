@@ -3,6 +3,7 @@ My Docker repositories use [yamllint](https://github.com/adrienverge/yamllint) a
 ```bash
 # Use the Makefile to lint the repository.
 $ make lint
+
 # Manually lint
 $ yamllint .
 $ hadolint Dockerfile
