@@ -1,5 +1,8 @@
-## Restart buildkit
+## Building
+### Restart buildkit
+
 Often times when coming back to a docker build, the buildkit container needs to be restarted for some reason.
+
 ```bash
 ------                                                                                                                                                                                                             
  > [base 4/4] RUN   echo "**** install packages ****" &&   apk add --no-cache     wget=1.21.1-r1     gzip=1.10-r1:
@@ -14,7 +17,8 @@ CONTAINER ID        IMAGE                           ...  NAMES
 $ docker restart buildx_buildkit_mybuilder0
 ```
 
-## Alpine Packages
+### Alpine Packages
+
 Hadolint recommends that the package version be pinned ([DL3018](https://github.com/hadolint/hadolint/wiki/DL3018)). However, Alpine repositories don't keep older version of packages and so building older versions of Docker images may give errors. To solve these errors, the package versions need to be updated.
 
 There are multiple ways to get the package version.
@@ -34,3 +38,15 @@ $ docker run --rm -it alpine:3.13.1 /bin/ash -c "apk update && apk policy <packa
 ...
 ```
 Make sure `alpine:3.13.1` is replaced with the base image version that you're using.
+
+## Makefile
+
+Most issues with the `Makefile` are because the command lines underneath the target are not prefixed with <kbd>Tab</kbd>. See [reference](https://stackoverflow.com/a/2131227/1061279).
+
+## Publishing
+
+If you receive an unauthorized error when trying to publish the image using the `ci` github action, it's most likely because you either have invalid credentials, or with respect to quay.io, the repository hasn't been created or the robot account hasn't been given write access.
+
+```bash
+Unauthorized 401
+```
