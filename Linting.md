@@ -3,9 +3,15 @@ My Docker repositories use [yamllint](https://github.com/adrienverge/yamllint) a
 ```bash
 # Use the Makefile to lint the repository.
 $ make lint
-
+```
+## Yamllint
+```
 # Manually lint
 $ yamllint .
+```
+## Hadolint
+```
+# Manually lint
 $ hadolint Dockerfile
 ```
 ## Pre-commit hook
@@ -19,3 +25,6 @@ pre-commit install
 pre-commit install-hooks
 ```
 Currently, this only works on `amd64` systems.
+
+## Github Action
+The [lint github action](https://github.com/nicholaswilde/docker-template/blob/main/.github/workflows/lint.yaml) is also used to lint the repo upon commit.
