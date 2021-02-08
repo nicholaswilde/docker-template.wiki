@@ -5,5 +5,6 @@
   * [Linting](./Linting)
   * [Makefile](./Makefile)
   * [Security](./Security)
+  * [Publishing](./Publishing)
 * [Troubleshooting](./Troubleshooting)
 * [FAQ](./FAQ)
