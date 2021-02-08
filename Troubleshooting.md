@@ -1,4 +1,4 @@
-## Building
+## Development
 ### Restart buildkit
 
 Often times when coming back to a docker build, the buildkit container needs to be restarted for some reason.
