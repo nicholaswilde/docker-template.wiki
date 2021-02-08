@@ -1,4 +1,9 @@
 My Docker repositories use a [Makefile](https://www.gnu.org/software/make/manual/make.html) to perform common commands.
+
+### make.env
+
+The `Makefile` uses the `make.env` file to pass arguments to the `make` commands.
+
 ### Helper commands
 ```bash
 # List the Makefile variables
