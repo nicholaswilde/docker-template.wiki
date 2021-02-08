@@ -20,4 +20,17 @@ Hadolint recommends that the package version be pinned ([DL3018](https://github.
 There are multiple ways to get the package version.
 1. Use the [online database](https://pkgs.alpinelinux.org/packages) to lookup the package version.
 2. Use the error output to get the latest version of the package.
-3. Launch a shell of the Alpine base image and run `apk policy <package name>`.
+3. Launch a shell of the Alpine base image.
+```bash
+$ docker run --rm -it alpine:3.13.1 /bin/ash
+$ apk policy <package name>
+```
+4. Alternatively, you can get the package version directly.
+```bash
+$ docker run --rm -it alpine:3.13.1 /bin/ash -c "apk update && apk policy <package name>"
+...
+<package name> policy:
+  1.21.1-r1:
+...
+```
+Make sure `alpine:3.13.1` is replaced with the base image version that you're using.
