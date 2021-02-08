@@ -12,3 +12,6 @@ $ make vars
 # List the Makefile targets
 $ make help
 ```
+
+## Troubleshooting
+Most issues with the `Makefile` are because the command lines underneath the target are not prefixed with <kbd>Tab</kbd>. See [reference](https://stackoverflow.com/a/2131227/1061279).
