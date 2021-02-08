@@ -1,6 +1,6 @@
 ## Setup
 1. Browse to `.github/workflows/ci.yaml` file.
-2. Take note of the require github secrets. E.g. DOCKERHUB_TOKEN.
+2. Take note of the required github secrets. E.g. `DOCKERHUB_TOKEN`.
 3. Add the [repo secrets](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository).
 
 ### Quay.io
@@ -12,7 +12,7 @@ For the Quay.io registry, you'll need to manually create an image repository. It
 
 ## Publishing
 
-Publishing images is done through the [ci github action](https://github.com/nicholaswilde/docker-template/blob/main/.github/workflows/ci.yaml). The action is manually triggered in order to be able to set the VERSION and LS variables. The github action also creates a release.
+Publishing images is done through the [ci github action](https://github.com/nicholaswilde/docker-template/blob/main/.github/workflows/ci.yaml). The action is manually triggered in order to be able to set the `VERSION` and `LS` variables. The github action also creates a release.
 
 The name of the image is taken from the repository name after `docker-`. So, repo `docker-etherpad` would have an image name of `etherpad`.
 
