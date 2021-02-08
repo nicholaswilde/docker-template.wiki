@@ -11,7 +11,7 @@ $ hadolint Dockerfile
 ## Pre-commit hook
 
 If you want to automatically generate `README.md` files with a pre-commit hook, make sure you
-[install the pre-commit binary](https://pre-commit.com/#install), and add a [.pre-commit-config.yaml file](./.pre-commit-config.yaml)
+[install the pre-commit binary](https://pre-commit.com/#install), and add a `.pre-commit-config.yaml`
 to your project. Then run:
 
 ```bash
