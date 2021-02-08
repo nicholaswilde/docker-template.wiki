@@ -3,3 +3,4 @@
   * [Linting](./Linting)
   * [Makefile](./Makefile)
   * [Security](./Security)
+  * [Publishing](./Publishing)
