@@ -25,7 +25,15 @@ There are multiple ways to get the package version.
 1. Use the [online database](https://pkgs.alpinelinux.org/packages) to lookup the package version.
 2. Use the error output to get the latest version of the package.
 ```bash
+#42 0.206 **** install packages ****
+#42 0.210 fetch http://dl-cdn.alpinelinux.org/alpine/v3.12/main/x86_64/APKINDEX.tar.gz
+#42 0.332 fetch http://dl-cdn.alpinelinux.org/alpine/v3.12/community/x86_64/APKINDEX.tar.gz
+#42 0.442 ERROR: unsatisfiable constraints:
+#42 0.458   mysql-client-10.4.17-r1:
+#42 0.458     breaks: world[mysql-client=10.4.15-r0]
 ```
+In the above example, the `mysql-client` package version needs to be set to `10.4.17-r1`.
+
 3. Launch a shell of the Alpine base image and get the policy of the package you're trying to install.
 ```bash
 $ docker run --rm -it alpine:3.13.1 /bin/ash
