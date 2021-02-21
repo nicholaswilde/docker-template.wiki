@@ -14,6 +14,17 @@ $ yamllint .
 # Manually lint
 $ hadolint Dockerfile
 ```
+
+### Pin Package Versions ([DL3008](https://github.com/hadolint/hadolint/wiki/DL3008))
+
+1. Copy the packages list and name of the base image from the `Dockerfile` to variables `PACKAGES` and `BASE` respectively in `make.env/task.env`.
+2. Run `make packages/task packages` to list the package versions.
+3. Copy the package versions from `stdout` over to the `Dockerfile`.
+
+Similar steps may be taken to pin `pip` ([DL3013](https://github.com/hadolint/hadolint/wiki/DL3013)) and `npm` ([DL3016](https://github.com/hadolint/hadolint/wiki/DL3016)) packages
+
+Alternatively, a `shell` may be launched of the build image and manually run `apk policy <package>` or `apt-update && apt-cache policy <package>` to get the package versions.
+
 ## Pre-commit hook
 
 If you want to automatically generate `README.md` files with a pre-commit hook, make sure you
