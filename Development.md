@@ -31,6 +31,7 @@ $ make build
 6. Use `make load/task load` to load the image to your cache.
 7. Use `make run/task run` to run the image. You may use <kbd>Ctrl</kbd> + <kbd>c</kbd> or <kbd>Ctrl</kbd> + <kbd>z</kbd> to stop the image. Because the image is started using `make` or `task`, the container might not stop correctly. You may use `make stop/task stop` to stop the container.
 8. Use `make stop` to stop the container if it's running the in background.
+9. [Lint](./Lint) the images.
 
 ## Troubleshooting
 
