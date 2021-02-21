@@ -2,5 +2,6 @@
   * [Development](./Development)
   * [Linting](./Linting)
   * [Makefile](./Makefile)
+  * [Taskfile](./Taskfile)
   * [Security](./Security)
   * [Publishing](./Publishing)
