@@ -19,6 +19,16 @@ $ hadolint Dockerfile
 
 1. Copy the packages list and name of the base image from the `Dockerfile` to variables `PACKAGES` and `BASE` respectively in `make.env/task.env`.
 2. Run `make packages/task packages` to list the package versions.
+
+```shell
+$ task packages-alpine
+...
+ca-certificates policy:
+  20191127-r5:
+    lib/apk/db/installed
+    http://dl-cdn.alpinelinux.org/alpine/v3.13/main
+...
+```
 3. Copy the package versions from `stdout` over to the `Dockerfile`.
 
 Similar steps may be taken to pin `pip` ([DL3013](https://github.com/hadolint/hadolint/wiki/DL3013)) and `npm` ([DL3016](https://github.com/hadolint/hadolint/wiki/DL3016)) packages
