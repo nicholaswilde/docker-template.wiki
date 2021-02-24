@@ -19,6 +19,19 @@ Also checkout [qemu-user-static](https://github.com/multiarch/qemu-user-static#g
 ```bash
 $ make build
 ```
+## task
+
+The docker repos are in the process of being converted to using [task](https://github.com/go-task/task/) rather than `make` for better flexibility.
+
+### Installation
+```
+# For Default Installion to ./bin with debug logging
+sh -c "$(curl --location https://taskfile.dev/install.sh)" -- -d
+
+# For Installation To /usr/local/bin for userwide access with debug logging
+# May require sudo sh
+sh -c "$(curl --location https://taskfile.dev/install.sh)" -- -d -b /usr/local/bin
+```
 
 ## Development
 
