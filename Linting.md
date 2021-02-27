@@ -1,16 +1,19 @@
 My Docker repositories use [yamllint](https://github.com/adrienverge/yamllint) and [hadolint](https://github.com/hadolint/hadolint) to lint the repositories. 
 
-```bash
+```shell
 # Use the Makefile to lint the repository.
 $ make lint
 ```
+
 ## Yamllint
-```
+
+```shell
 # Manually lint
 $ yamllint .
 ```
+
 ## Hadolint
-```
+```shell
 # Manually lint
 $ hadolint Dockerfile
 ```
@@ -41,7 +44,7 @@ If you want to automatically generate `README.md` files with a pre-commit hook, 
 [install the pre-commit binary](https://pre-commit.com/#install), and add a `.pre-commit-config.yaml`
 to your project. Then run:
 
-```bash
+```shell
 $ pre-commit install
 $ pre-commit install-hooks
 ```
